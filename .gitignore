@@ -1,0 +1,14 @@
+# Data: downloaded by "01 Data Loading.ipynb", never committed
+# (Swissgrid data is copyright protected)
+data/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
