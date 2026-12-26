@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrr}
+\toprule
+ & estimation & \multicolumn{2}{c}{without COVID} & \multicolumn{2}{c}{with COVID} \\
+ &  & RMSE change & p-value & RMSE change & p-value \\
+benchmark & model &  &  &  &  \\
+\midrule
+random walk & AR(1) & $-$0.073 & 0.299 & $-$0.071 & 0.515 \\
+ & AR(1) + raw & $-$0.086 & 0.247 & $-$0.027 & 0.834 \\
+ & AR(1) + regression & $-$0.086 & 0.282 & 0.215 & 0.212 \\
+ & AR(1) + network & $-$0.101 & 0.238 & 0.182 & 0.356 \\
+historical mean & AR(1) & $-$0.476 & 0.098 & $-$0.473 & 0.077 \\
+ & AR(1) + raw & $-$0.489 & 0.089 & $-$0.429 & 0.136 \\
+ & AR(1) + regression & $-$0.489 & 0.091 & $-$0.186 & 0.520 \\
+ & AR(1) + network & $-$0.505 & 0.086 & $-$0.220 & 0.465 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+ & period & \multicolumn{2}{c}{all quarters} & \multicolumn{2}{c}{without 2020-21} & \multicolumn{2}{c}{normal times} \\
+ &  & RMSE change & p-value & RMSE change & p-value & RMSE change & p-value \\
+benchmark & model &  &  &  &  &  &  \\
+\midrule
+lasso, no electricity & lasso + regression & $-$0.039 & 0.667 & 0.210 & 0.151 & 0.050 & 0.347 \\
+ & lasso + network & $-$0.069 & 0.562 & 0.273 & 0.124 & 0.100 & 0.199 \\
+AR(1) & AR(1) + raw & $-$0.271 & 0.324 & 0.283 & 0.150 & 0.044 & 0.612 \\
+ & AR(1) + regression & $-$0.395 & 0.409 & 0.690 & 0.059 & 0.286 & 0.072 \\
+ & AR(1) + network & $-$0.444 & 0.389 & 0.705 & 0.077 & 0.253 & 0.177 \\
+ & WEA & $-$1.019 & 0.126 & 0.033 & 0.718 & 0.017 & 0.862 \\
+ & AR(1) + WEA & $-$0.893 & 0.120 & $-$0.064 & 0.483 & $-$0.102 & 0.285 \\
+ & KOF & $-$0.508 & 0.325 & 0.445 & 0.021 & 0.428 & 0.040 \\
+ & AR(1) + KOF & $-$0.849 & 0.132 & $-$0.013 & 0.808 & $-$0.027 & 0.634 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,20 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{estimated without COVID} & \multicolumn{3}{c}{estimated with COVID} \\
+ & normal times & COVID 2020-21 & 2022Q3-2023Q1 & normal times & COVID 2020-21 & 2022Q3-2023Q1 \\
+\midrule
+random walk & 0.74 & 4.89 & 1.04 & 0.74 & 4.89 & 1.04 \\
+historical mean & 1.14 & 5.12 & 0.37 & 1.14 & 5.19 & 0.37 \\
+AR(1) & 0.67 & 4.44 & 0.70 & 0.67 & 5.12 & 0.59 \\
+AR(1) + raw & 0.65 & 4.50 & 0.72 & 0.71 & 4.24 & 2.24 \\
+AR(1) + regression & 0.65 & 4.36 & 0.79 & 0.96 & 3.36 & 3.41 \\
+AR(1) + network & 0.64 & 4.16 & 0.88 & 0.92 & 3.18 & 3.57 \\
+WEA & 0.77 & 3.62 & 0.42 & 0.69 & 2.56 & 0.80 \\
+AR(1) + WEA & 0.55 & 3.87 & 0.70 & 0.57 & 2.99 & 0.87 \\
+KOF & 1.10 & 4.06 & 0.51 & 1.10 & 3.42 & 1.21 \\
+AR(1) + KOF & 0.58 & 3.42 & 0.47 & 0.64 & 3.05 & 0.73 \\
+lasso, no electricity & 0.56 & 3.88 & 0.70 & 0.57 & 2.99 & 0.87 \\
+lasso + regression & 0.57 & 3.90 & 0.76 & 0.62 & 2.66 & 1.89 \\
+lasso + network & 0.57 & 3.83 & 0.85 & 0.67 & 2.48 & 2.04 \\
+\bottomrule
+\end{tabular}
