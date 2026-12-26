@@ -16,8 +16,9 @@ from sklearn.model_selection import TimeSeriesSplit
 from sklearn.neural_network import MLPRegressor
 from sklearn.preprocessing import StandardScaler
 
-PROCESSED_DIR = Path("data/processed")
-RESULTS_DIR = Path("results")
+ROOT = Path(__file__).resolve().parent.parent  # main folder of the project
+PROCESSED_DIR = ROOT / "data" / "processed"
+RESULTS_DIR = ROOT / "results"
 
 TRAIN_END = "2021-12-31"  # last training day, before the energy crisis
 VALIDATION_YEARS = [2019, 2021]  # without 2020 (lockdown)

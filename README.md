@@ -42,7 +42,7 @@ All nowcasts are done twice, with and without the COVID years 2020 and 2021 in t
 
 ## Files
 
-Run the notebooks in this order. Each one uses files saved by the ones before.
+The notebooks are in the folder `code`. Run them in this order. Each one uses files saved by the ones before.
 
 1. `01 Data Loading and Cleaning.ipynb` downloads the data and saves clean files in `data/processed`.
 2. `02 Descriptive Analysis.ipynb` looks at the data before any model. It saves the figure on consumption and temperature.
@@ -52,8 +52,9 @@ Run the notebooks in this order. Each one uses files saved by the ones before.
 
 The other files are:
 
-- `nowcast_utils.py`: functions used by the notebooks, for example the models, the nowcasts and the tests.
+- `code/nowcast_utils.py`: functions used by the notebooks, for example the models, the nowcasts and the tests.
 - `requirements.txt`: the packages needed.
+- `data`: created by notebook 01, not in the repository (see below).
 - `results/figures`: the figures of the paper, as PDF.
 - `results/tables`: the tables of the paper, as LaTeX files.
 
@@ -72,6 +73,7 @@ pip install -r requirements.txt
 Then open the notebooks, for example in VS Code, and run them from top to bottom. You can also run a notebook from the terminal:
 
 ```bash
+cd code
 jupyter nbconvert --to notebook --execute --inplace "01 Data Loading and Cleaning.ipynb"
 ```
 
