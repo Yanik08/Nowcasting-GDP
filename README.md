@@ -43,7 +43,6 @@ All nowcasts are done twice, with and without the COVID years 2020 and 2021 in t
 ## Paper and recording
 
 - The paper is in `paper.pdf`.
-- The recording (about 15 minutes) is here: LINK
 
 ## Files
 
