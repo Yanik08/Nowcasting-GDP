@@ -40,6 +40,11 @@ All nowcasts are done twice, with and without the COVID years 2020 and 2021 in t
 
 **Nowcast for the fourth quarter of 2026.** My nowcast is GDP growth of 2.2% compared with a year earlier. It uses AR(1) and the regression signal, without the COVID years, and electricity data for October and November. The typical error of this model in normal times is about 0.7 points. This gives a 90% range from 1.0% to 3.3%, if the quarter is a normal one. The nowcast was made in December 2026, before the official figure was published.
 
+## Paper and recording
+
+- The paper is in `paper.pdf`.
+- The recording (about 15 minutes) is here: LINK
+
 ## Files
 
 The notebooks are in the folder `code`. Run them in this order. Each one uses files saved by the ones before.
