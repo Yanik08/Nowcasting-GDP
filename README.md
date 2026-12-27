@@ -43,6 +43,7 @@ All nowcasts are done twice, with and without the COVID years 2020 and 2021 in t
 ## Paper and recording
 
 - The paper is in `paper.pdf`.
+- The recording is here : https://unils-my.sharepoint.com/:v:/r/personal/yanik_bittel_unil_ch/_layouts/15/stream.aspx?id=%2Fpersonal%2Fyanik_bittel_unil_ch%2FDocuments%2FADA%20-%202026.mp4&share=cQqLt6IGUVAORaL-8UZevVxiEgUDA22fFdF4Eyd2F_B1nGA2pA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0
 
 ## Files
 
